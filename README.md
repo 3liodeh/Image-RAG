@@ -7,7 +7,7 @@
 ## 📂 Project Overview  
 - **📦 Data**:  
   - A subset of the CXR8 dataset from [Hclinical center](https://nihcc.app.box.com/v/ChestXray-NIHCC/folder/36938765345).  
-  - The dataset contains **5000 images** (~2 GB).  
+  - The dataset contains **5000 images** (~4 GB).  
 - **🧠 Model**:  
   - `facebook/dinov3-vit7b16-pretrain-lvd1689m` for extracting embeddings.  
   - Each image is represented by a **4096-D feature vector**.  
