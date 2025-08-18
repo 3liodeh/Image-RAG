@@ -45,7 +45,7 @@ flowchart LR
 
 | Stage                | Size/Count       |
 |---------------------|----------------|
-| First batch images   | ~2 GB           |
+| First batch images   | ~4 GB           |
 | Number of images     | 5000 images     |
 | Features size        | 78 MB           |
 | Metadata size        | 340 KB          |
